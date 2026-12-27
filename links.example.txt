@@ -1,0 +1,4 @@
+# One URL per line. Blank lines and # comments are ignored.
+https://sudeekshith-acharya.github.io/
+https://sudeekshith-acharya.github.io/shadow-ai-agent/
+https://sudeekshith-acharya.github.io/sql-injection-demo/
