@@ -1,5 +1,7 @@
 # link-check
 
+![tests](https://img.shields.io/github/actions/workflow/status/sudeekshith-acharya/link-check/tests.yml?branch=main&label=tests)
+
 A small command line tool that takes a list of URLs and tells you which ones are broken. It prints the status code, the address each link finally lands on after redirects, and a clear OK or FAIL. The exit code is 1 when anything failed, so it can sit in a pre-publish check.
 
 I wrote it because the links that break are never the ones you remember: the demo URL on an old project, the screenshot in a README, the Codespaces badge. Checking twenty by hand in a browser is slow and you stop doing it.
